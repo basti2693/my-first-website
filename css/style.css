@@ -164,6 +164,18 @@ h2 {
    7. SECTION BACKGROUNDS
 ================================= */
 
+.home-text {
+    max-width: 750px;
+    margin: 30px auto;
+    text-align: left;
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+.home-text p {
+    margin-bottom: 20px;
+}
+
 .farm-text {
     max-width: 750px;
     margin: 30px auto;
